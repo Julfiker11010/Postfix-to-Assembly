@@ -147,5 +147,3 @@ This project demonstrates practical applications of fundamental computer archite
 - Exploring how compilers translate expressions into low-level instructions.
 
 ---
-
-⭐ If you find this project useful for learning compiler code generation and register allocation, feel free to explore the source code!
