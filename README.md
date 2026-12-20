@@ -145,5 +145,3 @@ This project demonstrates practical applications of fundamental computer archite
 - Learning basic assembly instruction formats.
 - Understanding register allocation and register reuse.
 - Exploring how compilers translate expressions into low-level instructions.
-
----
