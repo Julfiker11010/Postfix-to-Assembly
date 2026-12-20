@@ -1,5 +1,7 @@
 # Postfix Expression to Assembly Code Generator
 
+I developed a project titled "Postfix Expression to Assembly Code Generator" as part of the CSE360 – Computer Architecture
+
 A simple compiler back-end project developed in **C** that converts postfix (Reverse Polish Notation) arithmetic expressions into assembly-style instructions using stack-based processing and automatic register allocation.
 
 ## 📌 Project Overview
